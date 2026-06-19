@@ -43,7 +43,7 @@ ajay@github:~$ git log --oneline --graph
 ---
 
 ```bash
-ajay@github:~$ github-stats --user YOUR_USERNAME
+ajay@github:~$ github-stats --user ajaykarthickathimoolam
 ```
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajaykarthickathimoolam&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3)
