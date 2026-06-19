@@ -24,7 +24,7 @@ ajay@github:~$ cat stack.json
   "frontend":  ["React", "Next.js", "TypeScript"],
   "backend":   ["Spring Boot", "Java", "REST APIs"],
   "devops":    ["Docker", "GitHub Actions", "CI/CD"],
-  "database":  ["PostgreSQL", "MySQL"]
+  "database":  ["PostgreSQL", "MySQL","Mongodb"]
 }
 ```
 
@@ -34,7 +34,7 @@ ajay@github:~$ cat stack.json
 ajay@github:~$ git log --oneline --graph
 ```
 ```
-* 5+ years  building full-stack products end-to-end
+* 2 years  building full-stack products end-to-end
 * Expert    in React + Spring Boot architecture
 * Strong    DevOps and CI/CD pipeline experience
 * Always    writing clean, maintainable code
@@ -55,14 +55,12 @@ ajay@github:~$ github-stats --user YOUR_USERNAME
 ajay@github:~$ contact --list
 ```
 ```
-  [email]     your@email.com
-  [linkedin]  linkedin.com/in/YOUR_HANDLE
-  [portfolio] your-portfolio.com
+  [email]     ajaykarthickathimoolam@email.com@email.com
+  [linkedin]  linkedin.com/in/ajay-karthick-a-a68835260
 ```
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ajaykarthickathimoolam@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://linkedin.com/in/ajay-karthick-a-a68835260](https://www.linkedin.com/in/ajay-karthick-a-a68835260?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 
 ---
 
