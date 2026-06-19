@@ -46,8 +46,8 @@ ajay@github:~$ git log --oneline --graph
 ajay@github:~$ github-stats --user YOUR_USERNAME
 ```
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3)
-![Streak](https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajaykarthickathimoolam&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3)
+![Streak](https://github-readme-streak-stats.herokuapp.com?user=ajaykarthickathimoolam&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff)
 
 ---
 
