@@ -1,73 +1,33 @@
-```
-╔══════════════════════════════════════════════════╗
-║              ajay@github ~ zsh                   ║
-╚══════════════════════════════════════════════════╝
-```
+# Ajay Karthick A
 
-```bash
-ajay@github:~$ whoami
-```
-```
-Ajay Karthick A — Senior Full Stack Engineer
-  Location  » India
-  Status    » Open to work & freelance
-  Motto     » "Ship it. Improve it. Repeat."
-```
+Senior Full Stack Engineer based in India, focused on React, Spring Boot, and reliable delivery from local development through CI/CD.
 
----
+I build product features end to end: user interface, API, data layer, and the deployment path that gets the change into review.
 
-```bash
-ajay@github:~$ cat stack.json
-```
-```json
-{
-  "frontend":  ["React", "Next.js", "TypeScript"],
-  "backend":   ["Spring Boot", "Java", "REST APIs"],
-  "devops":    ["Docker", "GitHub Actions", "CI/CD"],
-  "database":  ["PostgreSQL", "MySQL","Mongodb"]
-}
-```
+## Skills
 
----
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript |
+| Backend | Java, Spring Boot, REST APIs |
+| Data | PostgreSQL, MySQL, MongoDB |
+| Delivery | Docker, GitHub Actions, CI/CD |
 
-```bash
-ajay@github:~$ git log --oneline --graph
-```
-```
-* 2 years  building full-stack products end-to-end
-* Expert    in React + Spring Boot architecture
-* Strong    DevOps and CI/CD pipeline experience
-* Always    writing clean, maintainable code
-```
+## Selected work
 
----
+**[CodeHealer](https://github.com/ajaykarthickathimoolam/codehealer)**  
+Turns a Jira or Zoho bug ticket into a reviewed code change and a GitHub pull request. The repository contains the web app, Spring Boot API, job runner, and local CLI, so one clone includes every service.
 
-```bash
-ajay@github:~$ github-stats --user ajaykarthickathimoolam
-```
+**[Little India Express](https://github.com/ajaykarthickathimoolam/little-india-express-frontend)**  
+Public frontend for the Little India Express application. The matching API is in [little-india-express-backend](https://github.com/ajaykarthickathimoolam/little-india-express-backend).
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajaykarthickathimoolam&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3)
-![Streak](https://github-readme-streak-stats.herokuapp.com?user=ajaykarthickathimoolam&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=3fb950&currStreakLabel=58a6ff)
+**[Centralized Redux setup](https://github.com/ajaykarthickathimoolam/centralized-redux-setup)**  
+A reusable React data layer with Redux Toolkit, Axios, and shared API handling.
 
----
+## Contact
 
-```bash
-ajay@github:~$ contact --list
-```
-```
-  [email]     ajaykarthickathimoolam@email.com@email.com
-  [linkedin]  linkedin.com/in/ajay-karthick-a-a68835260
-```
+- Email: [ajaykarthickathimoolam@email.com](mailto:ajaykarthickathimoolam@email.com)
+- LinkedIn: [linkedin.com/in/ajay-karthick-a-a68835260](https://www.linkedin.com/in/ajay-karthick-a-a68835260)
+- GitHub: [github.com/ajaykarthickathimoolam](https://github.com/ajaykarthickathimoolam)
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ajaykarthickathimoolam@email.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://linkedin.com/in/ajay-karthick-a-a68835260](https://www.linkedin.com/in/ajay-karthick-a-a68835260?utm_source=share_via&utm_content=profile&utm_medium=member_android))
-
----
-
-
-  
-
-
-```bash
-ajay@github:~$ █
-```
+Open to full-time and freelance work.
